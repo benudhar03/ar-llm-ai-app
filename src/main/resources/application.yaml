@@ -1,0 +1,63 @@
+server:
+  port: 8585
+
+# Common Swagger configuration
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    tags-sorter: alpha
+    operations-sorter: alpha
+    display-request-duration: true
+spring:
+  application:
+    name: ar-llm-ai-app
+  config:
+    import: optional:classpath:properties.env
+  ai:
+    # === OPENAI ===
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        options:
+          model: ${OPENAI_MODEL:gpt-4o-mini}
+          temperature: ${OPENAI_TEMPERATURE:0.7}
+          max-tokens: ${OPENAI_MAX_TOKENS:1000}
+
+    # === GOOGLE VERTEX AI GEMINI ===
+    vertex:
+      ai:
+        gemini:
+          project-id: ${GCP_PROJECT_ID}
+          location: ${GCP_LOCATION:us-central1}
+          credentials:
+            resource: ${GCP_CREDENTIALS_PATH}
+          chat:
+            options:
+              model: ${GEMINI_MODEL:gemini-1.5-flash}
+              temperature: ${GEMINI_TEMPERATURE:0.7}
+              max-output-tokens: ${GEMINI_MAX_TOKENS:1000}
+    ollama:
+      base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+      chat:
+        options:
+          model: ${OLLAMA_MODEL:llama3.1:8b}
+          temperature: ${OLLAMA_TEMPERATURE:0.7}
+          num-predict: ${OLLAMA_MAX_TOKENS:1000}
+app:
+  ai:
+    default-provider: ${DEFAULT_AI_PROVIDER:openai}
+    timeout:
+      milliseconds: ${AI_TIMEOUT:30000}
+# Common health check configuration
+management:
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: when_authorized
+  endpoints:
+    web:
+      exposure:
+        include: health,info

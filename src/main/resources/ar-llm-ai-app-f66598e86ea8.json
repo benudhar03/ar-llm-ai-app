@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "ar-llm-ai-app",
+  "private_key_id": "f66598e86ea84195f1a3da912793c982da******",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAg*****/3fqobUr\nViw9PFaNFAPQohg7QCNb+6jIUCJHXSPhS94nkW/XOeiRi2ktfmbEywQVkA2e38Ct\n8uhP7Cm7EHpxZB63tL8SKtqm8511sE6/E3XtLC0AzBJL7NSLJbKsDkpQsT3nYhny\nY7qzxPewkq458XAPq6nzGYBClWA1bLX0CaJljeN4OvMwcCODzGUwm+U19bhnRsYw\nFrcdmh79Kw55/2bdoGoNGDN8+g0F1ekTmoA9sLYDfUE/mCQKRDnsIi6wGXP4rNbp\nGTXPgF77eC/PJUUJJ5QrqRPRaArTd8oUT96HWqSJnthkAv/XgEJ/hu6hEqe53bWY\nEn9k9zmtAgMBAAECggEAGvg6YnDHRq9VSCCmythSiJx/swJtwCdxQHTBxi7yHijJ\nxmDnuJwImw57wVwYJsfofuXhhcwgh8mxWg/HXE93m5cB16OrYMREE4cUCSjI4ZCD\nWcbwWnG9LVr9uCgPPyXxjcZJtFGULYzUzPycngJEfKSjyRekVoxAgZpvsVr0MXPX\n0fT3iQkHo0Zk+b6lwTtAYmIN6pHiM9dZSaA2OXfoPKTe2e9ZxKGsSsb4f8/gJbdt\n5II3QTEEKz/J/7FypgaDpaeprfdHX05rQ2ydYSiQFzAJUmyc7sQcQAE/7O7cX/ms\n9A5mukn2uerwqRc9d0oGcn4xpMB/6f806LAVLV5c3wKBgQD37/SexpX4lLPfsi79\nzAcaNiuam1FNpuJj3Zkg/HkXSY3R1mLD+MJRl3A2PR9tVoBBHKLmW5iOf7gaqEtN\n89tpuyKHNPTbnGcR6TYYLQH0xZom9wDV2zkxyv+YP85NM8wQlnxPijvu8s0KlHwY\nWAJZM7HyMea/ZtO8Fx5bNmUfqwKBgQDdZNf/6OKKWh00G6h7KXN44Uz6AoPt2k02\nV66fleaY0yibKgbDk2t3Bthm9eXgrqtwl//qe0uw5KaUKEAo9MlF6MCxeiE3DywN\nj8isJxgvrXR4Olvo9C+0eHoSmVBzBEZ1UPsYKuvxTvIQRQPXRoe6YAuJc3U9vSip\nMOGS8y4UBwKBgDAYayJ1sVfkOLRXE0iGUIZkJbc7E911Vws6TF8aur6qtQkUhlov\nojpDny/WUYdbNUvsKyl2cTSLUAJTzS/U8yYieAM0YZ9MSq4tyCGOcYey4UFXvuC9\nQu4Gy+gT0IgnWRmKp5iiXxfuH5pCzYPHZsU5AvbReUp9vusIrQnSlnE7AoGAI2qi\ncznaI6/OxCs4hJtY8Zl5KvWEDWTCvVLBiJ3+Saxd7pSGiHro0h2yOKZVo9/NZTGr\nquMWdLHfRAw8V1DxcdGOIdYbwicXMQQzYfbPE7F31FPhqB6IEyLCxH7qM7wXWWUf\nBfq3y96JMrkXqDSMOfBraA2kT8AW5RoAu/VTBbkCgYB1Sh3X36dsXm6a318FE7oV\nDY+Rrvb4C/g9Ag9sd3mqOHP/8NbZCzFsHiB0I2wX/2oaom65UjSu1yAKGv5k8mQq\nBtWmFu30lUn1rzsMJhF2tAXeUAVM6saAs9bxHPJA3JM2Tg1+aiYBViSWvb3bCVlA\nj4/zjeU6D0cK6kdaB4yBvA==\n-----END PRIVATE KEY-----\n",
+  "client_email": "vertex-ai-service@ar-llm-ai-app.iam.gserviceaccount.com",
+  "client_id": "1145680******45452",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/vertex-ai-service%40ar-llm-ai-app.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
